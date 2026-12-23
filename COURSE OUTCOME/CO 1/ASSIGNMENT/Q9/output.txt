@@ -1,0 +1,8 @@
+Valid age 35           -> accepted
+Invalid age -5         -> rejected: Age must be between 0 and 120
+Invalid age 130        -> rejected: Age must be between 0 and 120
+Blank patient ID       -> rejected: Patient ID must not be blank
+Negative fee -100      -> rejected: Fee must not be negative
+Book slot 2            -> accepted
+Book slot 2 again      -> rejected: Slot 2 is already booked
+Age after all attempts: 35 (state stayed consistent)

@@ -1,0 +1,6 @@
+digraph G { rankdir=BT; node [shape=record,fontname="Liberation Sans",fontsize=11]; edge [arrowhead=empty];
+P [label="{«abstract»\lPatient|- id : String\l- name : String\l- age : int\l|+ Patient(id, name, age)\l+ isSenior() : boolean\l+ calculatePriority() : int (abstract)\l+ category() : String (abstract)\l}"];
+W [label="{WalkInPatient||+ calculatePriority() : int  (20, +20 if senior)\l}"];
+A [label="{AppointmentPatient|- slotTime : String|+ calculatePriority() : int  (50, +20 if senior)\l}"];
+E [label="{EmergencyPatient|- reason : String|+ calculatePriority() : int  (100)\l}"];
+W->P; A->P; E->P; }

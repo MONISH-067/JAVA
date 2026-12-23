@@ -1,0 +1,13 @@
+Patient P001, age 67, 2026-12-23T10:30, token 12, fee Rs 500.00, PENDING
+Dr. Rao | booked slots: 1 | waiting tokens: [5, 9]
+Dr. Iyer | booked slots: 1 | waiting tokens: [7]
+Dr. Khan | booked slots: 0 | waiting tokens: []
+Age input '67' accepted
+Age input 'abc' rejected: not a number
+Age input '150' rejected: out of range 0-120
+Age input '-4' rejected: out of range 0-120
+Widening 67 -> 67.0 | Narrowing (int)499.99 -> 499
+double: 0.1 + 0.2 = 0.30000000000000004
+BigDecimal: 0.10 + 0.20 = 0.30
+int overflow: MAX_VALUE + 1 = -2147483648
+Math.addExact detects it: integer overflow

@@ -1,0 +1,4 @@
+Input: the assignment scenario (Community Health-Centre Appointment and Queue Management System).
+BusinessRulesCheck.java uses: categories Emergency / Appointment / Walk-in with ages 40 and 65; 5 token requests;
+two bookings of slot 2; ages -1, 0, 120, 121; fee -1; a blank ID.
+Evidence: analysis.md, output.txt, output_screenshot.png.

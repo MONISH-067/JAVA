@@ -1,0 +1,2 @@
+Two branch threads (A and B) each register 50 patients at the same time.
+Object life-cycle test: Patient "Asha" referenced by p1 and p2, then p1 = null, then p2 = null.

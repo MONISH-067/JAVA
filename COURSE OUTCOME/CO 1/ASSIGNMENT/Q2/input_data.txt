@@ -1,0 +1,4 @@
+Sample record : patient P001, age 67, appointment 2026-12-23 10:30, token 12, fee 500.00, status PENDING
+Doctors       : Dr. Rao, Dr. Iyer, Dr. Khan (8 slots each); Dr. Rao slot 2 booked, Dr. Iyer slot 0 booked
+Waiting tokens: Dr. Rao [5, 9], Dr. Iyer [7], Dr. Khan []
+Age inputs    : 67, abc, 150, -4

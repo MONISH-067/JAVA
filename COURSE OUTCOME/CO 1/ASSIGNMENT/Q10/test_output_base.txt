@@ -1,0 +1,19 @@
+ID   Type      Test case                                      Expected               Actual                 Result
+T1   Normal    Register walk-in gets token 1                  1                      1                      PASS
+T2   Normal    Second patient gets token 2                    2                      2                      PASS
+T3   Normal    Allocate preferred slot 3                      3                      3                      PASS
+T4   Normal    Emergency patient is called first              P3                     P3                     PASS
+T5   Normal    Appointment patient before walk-in             P2                     P2                     PASS
+T6   Normal    Bill equals doctor fee                         500.00                 500.00                 PASS
+T7   Normal    Bill status after payment                      PAID                   PAID                   PASS
+T8   Boundary  Age 120 accepted                               accepted               accepted               PASS
+T9   Boundary  Age 121 rejected                               rejected               rejected               PASS
+T10  Boundary  Age 60 is senior (priority 40)                 40                     40                     PASS
+T11  Boundary  Age 59 not senior (priority 20)                20                     20                     PASS
+T12  Boundary  All 8 slots booked, 9th gets no slot           null                   null                   PASS
+T13  Invalid   Blank patient ID rejected                      rejected               rejected               PASS
+T14  Invalid   Negative doctor fee rejected                   rejected               rejected               PASS
+T15  Invalid   Double-booking same slot rejected              rejected               rejected               PASS
+T16  Invalid   next() on empty queue returns null             null                   null                   PASS
+
+Total: 16   Passed: 16   Failed: 0

@@ -1,0 +1,7 @@
+Kumar (priority 50)
+Ravi (priority 100)
+  SMS to Kumar: Your token is 2. Please arrive at 10:30.
+  Amount due: Rs 500.00
+  Amount due: Rs 0.00
+AppointmentPatient implements Payable: true, Notifiable: true
+EmergencyPatient implements Notifiable: false

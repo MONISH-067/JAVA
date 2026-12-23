@@ -1,0 +1,3 @@
+Queue array: WalkInPatient(P1, 34), AppointmentPatient(P2, 67), EmergencyPatient(P3, 45)
+Fee test   : base fee 500.00 with no discount and with 20% discount
+equals test: WalkInPatient(P1, 34) added twice and WalkInPatient(P2, 50) added once to a HashSet

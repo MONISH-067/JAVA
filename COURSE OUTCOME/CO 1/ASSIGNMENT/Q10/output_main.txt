@@ -1,0 +1,20 @@
+--- Registration and appointment allocation ---
+WalkIn[P1, Asha, token 1] -> Asha with Dr. Rao at 10:00
+Appointment[P2, Kumar, token 2] -> Kumar with Dr. Rao at 10:30
+Emergency[P3, Ravi, token 3] -> Ravi with Dr. Rao at 09:00
+WalkIn[P4, Meena, token 4] -> Meena with Dr. Rao at 11:00
+--- Queue order (priority, then token) ---
+Call: Emergency[P3, Ravi, token 3] priority 100
+   Bill Rs 500.00 PAID
+Call: Appointment[P2, Kumar, token 2] priority 70
+   Bill Rs 500.00 PAID
+Call: WalkIn[P4, Meena, token 4] priority 40
+   Bill Rs 500.00 PAID
+Call: WalkIn[P1, Asha, token 1] priority 20
+   Bill Rs 500.00 PAID
+--- Daily summary ---
+Patients registered : 4
+Appointments booked : 4
+Still waiting       : 0
+Total billed        : Rs 2000.00
+Total collected     : Rs 2000.00

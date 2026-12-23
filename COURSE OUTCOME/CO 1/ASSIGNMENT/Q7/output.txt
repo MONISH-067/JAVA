@@ -1,0 +1,11 @@
+Runtime polymorphism (parent-type array):
+  P1 WalkInPatient -> priority 20
+  P2 AppointmentPatient -> priority 70
+  P3 EmergencyPatient -> priority 100
+Dynamic dispatch trace: queue[2].calculatePriority()
+  static type = Patient, runtime type = EmergencyPatient, method executed = EmergencyPatient.calculatePriority() -> 100
+Compile-time overloading:
+  calculateFee(base)      = 500.00
+  calculateFee(base, 20)  = 400.00
+equals() and hashCode():
+  Added 3 objects, 2 with ID P1 -> set size = 2

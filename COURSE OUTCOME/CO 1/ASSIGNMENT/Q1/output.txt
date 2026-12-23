@@ -1,0 +1,15 @@
+Rule: priority (Emergency 100, Appointment 50, Walk-in 20, +20 if age >= 60)
+  Emergency    age 40 -> 100    age 65 -> 100
+  Appointment  age 40 ->  50    age 65 ->  70
+  Walk-in      age 40 ->  20    age 65 ->  40
+Rule: one unique token per patient per day
+  Issued 5 tokens, unique tokens = 5
+Rule: one doctor slot holds one appointment
+  Booking slot 2, attempt 1: accepted
+  Booking slot 2, attempt 2: rejected (conflict)
+Rule: age 0-120, fee not negative, ID not blank
+  age -1 -> invalid
+  age 0 -> valid
+  age 120 -> valid
+  age 121 -> invalid
+  fee -1 -> invalid, blank ID -> invalid

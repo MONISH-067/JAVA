@@ -1,0 +1,8 @@
+Created: Asha (34), Kumar (default age 30), Ravi (Chest pain)
+Bill for Asha: Rs 500.00
+--- Invalid objects are rejected ---
+Blank ID      -> ID must not be blank
+Age 200       -> Age must be 0-120
+Negative fee  -> Fee must not be negative
+No doctor     -> Patient, doctor and time are required
+No reason     -> Reason is required

@@ -1,0 +1,1 @@
+AppointmentPatient(Kumar, fee 500); EmergencyPatient(Ravi); notification message "Your token is 2. Please arrive at 10:30."

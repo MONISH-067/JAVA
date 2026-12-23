@@ -1,0 +1,1 @@
+WalkInPatient(P1, Asha, 34); AppointmentPatient(P2, Kumar, 67, slot 10:30); EmergencyPatient(P3, Ravi, 45, "Chest pain")

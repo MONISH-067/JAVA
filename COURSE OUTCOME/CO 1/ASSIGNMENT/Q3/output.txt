@@ -1,0 +1,17 @@
+A1  Preferred slot 3 is free -> booked at 3              expected=3      actual=3      PASS
+A2  Preferred slot 3 taken -> next free slot 4           expected=4      actual=4      PASS
+A3  Emergency ignores preference -> earliest slot 0      expected=0      actual=0      PASS
+A4  Boundary: preferred slot 7 (last) is valid           expected=7      actual=7      PASS
+A5  Boundary: preferred slot -1 rejected                 expected=-1     actual=-1     PASS
+A6  Boundary: preferred slot 8 rejected                  expected=-1     actual=-1     PASS
+A7  All slots full -> -1                                 expected=-1     actual=-1     PASS
+A8  Patient with no slot added to waiting list           expected=1      actual=1      PASS
+B1  Emergency P3 is called first (priority 100)          expected=P3     actual=P3     PASS
+B2  Then senior appointment P2 (priority 70)             expected=P2     actual=P2     PASS
+B3  Then walk-in P1 (priority 20)                        expected=P1     actual=P1     PASS
+B4  Empty queue -> NONE                                  expected=null   actual=null   PASS
+B5  Equal priority -> lower token first                  expected=T1     actual=T1     PASS
+B6  Cancelled emergency skipped (continue)               expected=C2     actual=C2     PASS
+B7  Walk-in age 59 priority 20, age 60 priority 40       expected=20/40  actual=20/40  PASS
+
+Total: 15  Passed: 15  Failed: 0

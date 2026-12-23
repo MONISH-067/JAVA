@@ -1,0 +1,11 @@
+Constructor execution order:
+  Patient constructor runs for Asha
+  WalkInPatient constructor runs
+  Patient constructor runs for Kumar
+  AppointmentPatient constructor runs
+  Patient constructor runs for Ravi
+  EmergencyPatient constructor runs
+Inherited + specialised behaviour:
+  Asha -> Walk-in, priority 20
+  Kumar -> Appointment (10:30), priority 70
+  Ravi -> Emergency (Chest pain), priority 100

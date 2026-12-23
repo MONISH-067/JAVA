@@ -1,0 +1,4 @@
+Registered patients : 100
+Unique tokens issued: 100 (no duplicates, synchronized static counter)
+After p1 = null  : object still reachable? true
+After p2 = null  : object collected by GC? true (System.gc() is only a request to the JVM)

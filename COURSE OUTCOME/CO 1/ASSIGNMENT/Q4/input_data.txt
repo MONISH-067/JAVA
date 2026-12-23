@@ -1,0 +1,3 @@
+Valid objects  : Patient(P1, Asha, 34); Patient(P2, Kumar) [default age 30]; EmergencyPatient(P3, Ravi, 45, "Chest pain");
+                 Doctor(Dr. Rao, General, 500.00); Appointment(P1, Dr. Rao, 2026-12-23 10:00); Bill(appointment)
+Invalid inputs : blank ID, age 200, fee -10, missing doctor, empty emergency reason

@@ -1,0 +1,2 @@
+Patient(P1, Asha, 34); Doctor(D1, fee 500.00)
+Valid: age 35, book slot 2.   Invalid: age -5, age 130, blank patient ID, fee -100, book slot 2 again.
